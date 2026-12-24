@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maharashtra Digital Seva</title>
+<meta name="description" content="Maharashtra Digital Seva - महाराष्ट्रातील सरकारी सेवांची माहिती एका ठिकाणी">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f3f6fb;color:#243247;line-height:1.6}
+header{background:linear-gradient(120deg,#102b50,#1769aa);color:white;text-align:center;padding:35px 15px}
+header h1{font-size:32px}
+header p{margin-top:8px}
+nav{background:#0b203b;padding:14px;text-align:center;position:sticky;top:0;z-index:10}
+nav a{color:white;text-decoration:none;margin:7px 12px;font-size:14px}
+.container{max-width:1150px;margin:auto;padding:20px}
+.notice{background:#fff3d9;border-left:5px solid #ed922e;padding:14px;margin-bottom:20px;border-radius:7px}
+.search{width:100%;padding:14px;border:1px solid #ccd5e1;border-radius:8px;font-size:16px;margin-bottom:22px}
+h2{color:#123b67;margin:28px 0 15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:white;border:1px solid #e2e8f0;border-radius:12px;padding:18px;box-shadow:0 3px 12px #0000000a}
+.card h3{color:#14538b;margin-bottom:8px;font-size:18px}
+.card p{font-size:14px;color:#64748b;min-height:48px;margin-bottom:12px}
+.card a{display:inline-block;background:#1769aa;color:white;text-decoration:none;padding:9px 13px;border-radius:7px;font-size:14px}
+.card a:hover{background:#0b477e}
+.tag{font-size:11px;background:#e4f1ff;color:#15528b;padding:4px 8px;border-radius:20px}
+footer{margin-top:40px;background:#102b50;color:white;text-align:center;padding:25px}
+footer p{margin:5px}
+footer small{color:#d4e3f3}
+.hidden{display:none}
+@media(max-width:600px){header h1{font-size:25px}nav a{display:inline-block;margin:5px}}
+</style>
+</head>
+<body>
+
+<header>
+<h1>महाराष्ट्र डिजिटल सेवा</h1>
+<p>Maharashtra Digital Seva</p>
+<p>महाराष्ट्रातील नागरिकांसाठी सरकारी सेवांची माहिती एका ठिकाणी</p>
+</header>
+
+<nav>
+<a href="#rto">RTO सेवा</a>
+<a href="#land">जमीन अभिलेख</a>
+<a href="#government">सरकारी सेवा</a>
+<a href="#jobs">नोकरी व परीक्षा</a>
+</nav>
+
+<div class="container">
+
+<div class="notice">
+
+
+<input class="search" id="search" type="search"
+placeholder="सेवा शोधा / Search Services..."
+oninput="searchServices()">
+
+<!-- RTO SERVICES -->
+<section id="rto">
+<h2>🚗 RTO आणि वाहन सेवा</h2>
+<div class="grid">
+
+<div class="card">
+<span class="tag">HSRP</span>
+<h3>HSRP नंबर प्लेट</h3>
+<p>हाय सिक्युरिटी नंबर प्लेटची माहिती आणि बुकिंग.</p>
+<a href="https://transport.maharashtra.gov.in/1125/HSRP" target="_blank">अधिकृत पोर्टल</a>
+</div>
+
+<div class="card">
+<h3>Learning Licence</h3>
+<p>लर्निंग लायसन्ससाठी अर्ज.</p>
+<a href="https://sarathi.parivahan.gov.in/" target="_blank">Sarathi Portal</a>
+</div>
+
+<div class="card">
+<h3>Driving Licence</h3>
+<p>नवीन लायसन्स, नूतनीकरण आणि डुप्लिकेट.</p>
+<a href="https://sarathi.parivahan.gov.in/" target="_blank">Sarathi Portal</a>
+</div>
+
+<div class="card">
+<h3>Vehicle Registration / RC</h3>
+<p>वाहन नोंदणी आणि RC संबंधित सेवा.</p>
+<a href="https://vahan.parivahan.gov.in/" target="_blank">Vahan Portal</a>
+</div>
+
+<div class="card">
+<h3>मालकी हस्तांतरण</h3>
+<p>वाहनाची मालकी बदलण्याची सेवा.</p>
+<a href="https://vahan.parivahan.gov.in/" target="_blank">Vahan Portal</a>
+</div>
+
+<div class="card">
+<h3>E-Challan</h3>
+<p>वाहन चलन तपासणी आणि अधिकृत पेमेंट.</p>
+<a href="https://echallan.parivahan.gov.in/" target="_blank">E-Challan Portal</a>
+</div>
+
+<div class="card">
+<h3>वाहन कर आणि शुल्क</h3>
+<p>वाहन कर आणि लागू शुल्कांची माहिती.</p>
+<a href="https://vahan.parivahan.gov.in/" target="_blank">Vahan Portal</a>
+</div>
+
+<div class="card">
+<h3>Fancy / Choice Number</h3>
+<p>पसंतीचा वाहन नोंदणी क्रमांक.</p>
+<a href="https://vahan.parivahan.gov.in/" target="_blank">Vahan Portal</a>
+</div>
+
+<div class="card">
+<h3>RTO NOC</h3>
+<p>वाहनासाठी ना हरकत प्रमाणपत्र.</p>
+<a href="https://vahan.parivahan.gov.in/" target="_blank">Vahan Portal</a>
+</div>
+
+<div class="card">
+<h3>Fitness Certificate</h3>
+<p>वाहन फिटनेस प्रमाणपत्र सेवा.</p>
+<a href="https://vahan.parivahan.gov.in/" target="_blank">Vahan Portal</a>
+</div>
+
+<div class="card">
+<h3>Vehicle Permit</h3>
+<p>वाहन परमिट संबंधित सेवा.</p>
+<a href="https://vahan.parivahan.gov.in/" target="_blank">Vahan Portal</a>
+</div>
+
+<div class="card">
+<h3>PUC Certificate</h3>
+<p>प्रदूषण नियंत्रण प्रमाणपत्राची माहिती.</p>
+<a href="https://parivahan.gov.in/" target="_blank">Parivahan Portal</a>
+</div>
+
+<div class="card">
+<h3>RC पत्ता बदल</h3>
+<p>वाहन नोंदणी प्रमाणपत्रावरील पत्ता बदल.</p>
+<a href="https://vahan.parivahan.gov.in/" target="_blank">Vahan Portal</a>
+</div>
+
+<div class="card">
+<h3>Hypothecation</h3>
+<p>कर्ज नोंदणी किंवा कर्ज नोंद काढणे.</p>
+<a href="https://vahan.parivahan.gov.in/" target="_blank">Vahan Portal</a>
+</div>
+
+<div class="card">
+<h3>इतर RTO सेवा</h3>
+<p>वाहतूक विभागाच्या इतर नागरिक सेवा.</p>
+<a href="https://aaplesarkar.mahaonline.gov.in/en/CommonForm/CitizenServices_RTS" target="_blank">Aaple Sarkar</a>
+</div>
+
+<div class="card">
+<h3>RTO कार्यालय माहिती</h3>
+<p>महाराष्ट्रातील RTO कार्यालयांची माहिती.</p>
+<a href="https://transport.maharashtra.gov.in/" target="_blank">Transport Department</a>
+</div>
+
+</div>
+</section>
+
+<!-- LAND RECORDS -->
+<section id="land">
+<h2>🌾 जमीन अभिलेख सेवा</h2>
+<div class="grid">
+
+<div class="card">
+<h3>डिजिटल 7/12 उतारा</h3>
+<p>सातबारा उतारा आणि जमीन नोंदी.</p>
+<a href="https://bhulekh.mahabhumi.gov.in/" target="_blank">Mahabhulekh</a>
+</div>
+
+<div class="card">
+<h3>8A उतारा</h3>
+<p>खाते उतारा आणि जमीन अभिलेख.</p>
+<a href="https://bhulekh.mahabhumi.gov.in/" target="_blank">Mahabhulekh</a>
+</div>
+
+<div class="card">
+<h3>Property Card</h3>
+<p>मालमत्ता पत्रकाची माहिती.</p>
+<a href="https://mahabhumi.gov.in/" target="_blank">Mahabhumi</a>
+</div>
+
+</div>
+</section>
+
+<!-- GOVERNMENT SERVICES -->
+<section id="government">
+<h2>🏛️ महाराष्ट्र सरकारी सेवा</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Aaple Sarkar</h3>
+<p>विविध शासकीय प्रमाणपत्रे आणि नागरिक सेवा.</p>
+<a href="https://aaplesarkar.mahaonline.gov.in/" target="_blank">अधिकृत पोर्टल</a>
+</div>
+
+<div class="card">
+<h3>MahaDBT</h3>
+<p>शिष्यवृत्ती आणि सरकारी योजनांसाठी पोर्टल.</p>
+<a href="https://mahadbt.maharashtra.gov.in/" target="_blank">MahaDBT</a>
+</div>
+
+<div class="card">
+<h3>PAN Card</h3>
+<p>PAN कार्डसाठी अधिकृत सेवा.</p>
+<a href="https://www.incometax.gov.in/" target="_blank">Income Tax Portal</a>
+</div>
+
+<div class="card">
+<h3>Aadhaar Services</h3>
+<p>आधारविषयक अधिकृत माहिती आणि सेवा.</p>
+<a href="https://uidai.gov.in/" target="_blank">UIDAI</a>
+</div>
+
+<div class="card">
+<h3>Maharashtra Government</h3>
+<p>महाराष्ट्र शासनाचे अधिकृत पोर्टल.</p>
+<a href="https://www.maharashtra.gov.in/" target="_blank">Government Portal</a>
+</div>
+
+</div>
+</section>
+
+<!-- JOBS -->
+<section id="jobs">
+<h2>📚 सरकारी नोकरी आणि परीक्षा</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Maharashtra Police</h3>
+<p>पोलीस भरती आणि अधिकृत सूचना.</p>
+<a href="https://www.mahapolice.gov.in/" target="_blank">Police Portal</a>
+</div>
+
+<div class="card">
+<h3>MPSC</h3>
+<p>महाराष्ट्र लोकसेवा आयोगाच्या परीक्षा.</p>
+<a href="https://mpsc.gov.in/" target="_blank">MPSC Portal</a>
+</div>
+
+<div class="card">
+<h3>National Career Service</h3>
+<p>रोजगार आणि करिअरविषयक सरकारी सेवा.</p>
+<a href="https://www.ncs.gov.in/" target="_blank">NCS Portal</a>
+</div>
+
+</div>
+</section>
+</div>
+
+<footer>
+<p><strong>Maharashtra Digital Seva</strong></p>
+<p>Powered by Deepak Somvanshi</p>
+<small>स्वतंत्र माहिती पोर्टल • महाराष्ट्र शासनाची अधिकृत वेबसाइट नाही</small>
+</footer>
+
+<script>
+function searchServices(){
+ const query=document.getElementById("search").value.toLowerCase();
+ document.querySelectorAll(".card").forEach(card=>{
+  card.style.display=card.innerText.toLowerCase().includes(query)?"block":"none";
+ });
+}
+</script>
+
+</body>
+</html>
